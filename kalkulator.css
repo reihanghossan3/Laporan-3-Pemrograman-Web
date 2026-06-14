@@ -1,0 +1,89 @@
+/* Reihan Muhammad Ghossan - 202332084 */
+.calc-card h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.bobot-info {
+    display: flex;
+    justify-content: space-around;
+    background-color: #E2E8F0;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+    font-weight: 600;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #CBD5E1;
+    border-radius: 5px;
+    transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0284C7;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#error-msg {
+    background-color: #FEE2E2;
+    color: #DC2626;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+#hasil-container {
+    margin-top: 2rem;
+    text-align: center;
+    padding-top: 1.5rem;
+    border-top: 2px dashed #CBD5E1;
+}
+.grade-box {
+    display: inline-block;
+    padding: 10px 30px;
+    border-radius: 5px;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.grade-A { background-color: #10B981; }
+.grade-B { background-color: #3B82F6; }
+.grade-C { background-color: #F59E0B; }
+.grade-D { background-color: #F97316; }
+.grade-E { background-color: #EF4444; }

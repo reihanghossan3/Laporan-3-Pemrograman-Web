@@ -1,0 +1,58 @@
+<!-- Reihan Muhammad Ghossan - 202332084 -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Nilai | Reihan Muhammad Ghossan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="kalkulator.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="brand">Portofolio</div>
+        <div class="nav-links">
+            <a href="index.html">Tentang Saya</a>
+            <a href="kalkulator.html" class="active">Kalkulator Nilai</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card calc-card">
+            <h2>Kalkulator Nilai Akhir</h2>
+            <div class="bobot-info">
+                <span>Tugas: 30%</span>
+                <span>UTS: 30%</span>
+                <span>UAS: 40%</span>
+            </div>
+
+            <div id="error-msg" class="hidden"></div>
+
+            <div class="input-group">
+                <label for="nilaiTugas">Nilai Tugas (0-100)</label>
+                <input type="number" id="nilaiTugas" placeholder="Contoh: 85">
+            </div>
+            
+            <div class="input-group">
+                <label for="nilaiUts">Nilai UTS (0-100)</label>
+                <input type="number" id="nilaiUts" placeholder="Contoh: 80">
+            </div>
+
+            <div class="input-group">
+                <label for="nilaiUas">Nilai UAS (0-100)</label>
+                <input type="number" id="nilaiUas" placeholder="Contoh: 90">
+            </div>
+
+            <button id="btnHitung">Hitung Nilai</button>
+
+            <div id="hasil-container" class="hidden">
+                <h3>Hasil Akhir</h3>
+                <p>Total Nilai: <span id="skorAkhir"></span></p>
+                <div id="gradeAkhir" class="grade-box"></div>
+            </div>
+        </div>
+    </div>
+    <script src="kalkulator.js"></script>
+</body>
+</html>
